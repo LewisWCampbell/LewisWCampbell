@@ -29,8 +29,8 @@
       .tag  { opacity: 0; animation: rise 1.0s ease-out 2.0s forwards; }
       @keyframes rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: translateY(0) } }
       .sub  { font: 500 20px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffcc00; letter-spacing: 3px; }
-      .role { font: 400 17px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #a9a9b3; }
-      .mono { font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8A2BE2; }
+      .role { font: 400 17px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffcc00; }
+      .mono { font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ffcc00; }
     </style>
   </defs>
 

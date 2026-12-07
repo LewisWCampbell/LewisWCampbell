@@ -19,24 +19,24 @@ MS Business Analytics, Chapman University (Argyros) · Orange County, CA
 
 <br>
 
-## <img src="assets/icons/user-round.svg" width="26" height="26" align="top" alt=""> About me
+## About me
 
 I work at the intersection of **data engineering, machine learning, and applied AI**. By day I redesign data architecture so AI can run inside real operations; by night I do applied research on machine consciousness and model alignment. Before analytics I spent three years in the creator economy as a talent manager and blockchain consultant, which is why most of my projects start with a business question and end with something deployed.
 
-- <img src="assets/icons/telescope.svg" width="18" height="18" align="top" alt=""> **Currently:** building experimental models and advanced sports analytics
-- <img src="assets/icons/brain.svg" width="18" height="18" align="top" alt=""> **Researching:** machine consciousness and alignment at L.U.C.I.D. Lab
-- <img src="assets/icons/puzzle.svg" width="18" height="18" align="top" alt=""> **Favorite problems:** unsupervised structure in messy catalogs, LLM fine-tuning and evaluation
-- <img src="assets/icons/lightbulb.svg" width="18" height="18" align="top" alt=""> **Thinking about:** philosophy of mind, AI consciousness, decentralized systems
-- <img src="assets/icons/phone-call.svg" width="18" height="18" align="top" alt=""> **Fastest way to reach me:** [call or text Elle](https://lewiswcampbell.com/ask.html), the AI that answers my phone
+- **Currently:** building experimental models and advanced sports analytics
+- **Researching:** machine consciousness and alignment at L.U.C.I.D. Lab
+- **Favorite problems:** unsupervised structure in messy catalogs, LLM fine-tuning and evaluation
+- **Thinking about:** philosophy of mind, AI consciousness, decentralized systems
+- **Fastest way to reach me:** [call or text Elle](https://lewiswcampbell.com/ask.html), the AI that answers my phone
 
 <br>
 
-## <img src="assets/icons/rocket.svg" width="26" height="26" align="top" alt=""> Featured projects
+## Featured projects
 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/LewisWCampbell/RIDEZ"><img src="assets/icons/car-front.svg" width="24" height="24" align="top" alt=""> RIDEZ: your phone, turned into a rally navigator</a></h3>
+      <h3><a href="https://github.com/LewisWCampbell/RIDEZ">RIDEZ: your phone, turned into a rally navigator</a></h3>
       <p>An installable driving HUD that streams live GPS and motion sensors into speed, heading and G-force gauges over a Mapbox map, overlays scored "fun roads" from a PostGIS backend, snaps you to the road you're on, and scores how well you drive it. Every drive replays as an animated clip you can export to video. 13.6K lines of strict TypeScript, 124 tests, live in production.</p>
       <p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Mapbox GL</code> <code>Zustand</code> <code>IndexedDB</code> <code>FastAPI</code> <code>PostGIS</code> <code>Vercel</code></p>
       <p><a href="https://ridez.mobi">Try it at ridez.mobi</a> · <a href="https://github.com/LewisWCampbell/RIDEZ">Source</a></p>
@@ -44,37 +44,31 @@ I work at the intersection of **data engineering, machine learning, and applied 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/LewisWCampbell/ELLIE"><img src="assets/icons/phone-call.svg" width="24" height="24" align="top" alt=""> Elle: the AI that answers my phone</a></h3>
+      <h3><a href="https://github.com/LewisWCampbell/ELLIE">Elle: the AI that answers my phone</a></h3>
       <p>A voice + SMS + web agent that answers questions about my work, shows projects in your browser while you talk, and books intro calls onto my real calendar. One Node service on Cloud Run bridging Twilio media streams, Deepgram STT/TTS, Claude, and Google Calendar, with BM25 retrieval over my own knowledge base.</p>
       <p><code>Node.js</code> <code>Claude API</code> <code>Twilio</code> <code>Deepgram</code> <code>Cloud Run</code> <code>WebSockets</code></p>
       <p><a href="https://lewiswcampbell.com/ask.html">Try it</a> · <a href="https://lewiswcampbell.com/blog/">Read the build log</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/LewisWCampbell/Capstone-Project-Hollywood"><img src="assets/icons/clapperboard.svg" width="24" height="24" align="top" alt=""> Movie Rails: a recommendation engine with zero viewing data</a></h3>
+      <h3><a href="https://github.com/LewisWCampbell/Capstone-Project-Hollywood">Movie Rails: a recommendation engine with zero viewing data</a></h3>
       <p>Clusters <b>8,000 films</b> into <b>67 human-readable streaming rails</b> using only content features: a 248-feature genome, genres, and eras. UMAP → HDBSCAN for structure, XGBoost + SHAP to validate and explain every rail, auto-naming, and a curator dashboard. Won the 2026 Argyros MSBA Academic Achievement Award.</p>
       <p><code>Python</code> <code>UMAP</code> <code>HDBSCAN</code> <code>XGBoost</code> <code>SHAP</code> <code>Streamlit</code></p>
       <p><a href="https://capstone-project-hollywood.streamlit.app/">Live dashboard</a> · <a href="https://lewiswcampbell.com/blog/movie-rails-capstone.html">Case study</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt1.html"><img src="assets/icons/trending-up.svg" width="24" height="24" align="top" alt=""> Moneyball for Creator Marketing</a></h3>
+    <td colspan="2" valign="top">
+      <h3><a href="https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt1.html">Moneyball for Creator Marketing</a></h3>
       <p>Scraped <b>934K YouTube videos</b> across 434 channels to build a data-driven creator-selection system for brand campaigns, then moved the pipeline from a laptop to scalable AWS infrastructure. Built from three years of negotiating $250K+ campaigns and wishing the numbers existed.</p>
       <p><code>Python</code> <code>AWS</code> <code>YouTube Data API</code> <code>Pandas</code> <code>SQL</code></p>
       <p><a href="https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt1.html">Part 1: the data</a> · <a href="https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt2.html">Part 2: infrastructure</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="assets/icons/hard-hat.svg" width="24" height="24" align="top" alt=""> PPE Detection: CNN vs ViT vs YOLO</h3>
-      <p>Computer-vision pipeline for detecting personal protective equipment on job sites. Benchmarked a self-trained CNN, a Vision Transformer, and YOLO in parallel across three datasets to compare accuracy, speed, and data efficiency for a real safety-monitoring use case.</p>
-      <p><code>PyTorch</code> <code>TensorFlow</code> <code>YOLO</code> <code>Vision Transformers</code> <code>OpenCV</code></p>
-      <p><a href="https://lewiswcampbell.com">Details on my site</a></p>
     </td>
   </tr>
 </table>
 
 <br>
 
-## <img src="assets/icons/wrench.svg" width="26" height="26" align="top" alt=""> Toolkit
+## Toolkit
 
 **Languages & data**
 
@@ -113,18 +107,18 @@ I work at the intersection of **data engineering, machine learning, and applied 
 
 <br>
 
-## <img src="assets/icons/pen-line.svg" width="26" height="26" align="top" alt=""> Writing
+## Writing
 
 | Post | What it's about |
 |---|---|
-| <img src="assets/icons/clapperboard.svg" width="18" height="18" align="top" alt=""> [Movie Rails: Building a Streaming Recommendation Engine from Scratch](https://lewiswcampbell.com/blog/movie-rails-capstone.html) | How I clustered 8,000 films into rails a curator would actually ship |
-| <img src="assets/icons/phone-call.svg" width="18" height="18" align="top" alt=""> [Building Elle: The AI That Answers My Phone](https://lewiswcampbell.com/blog/) | Voice agents, latency budgets, and letting an LLM touch a real calendar |
-| <img src="assets/icons/link.svg" width="18" height="18" align="top" alt=""> [Blockchain for Creators: Where Sovereignty Matters](https://lewiswcampbell.com/blog/) | What three years in the creator economy taught me about ownership |
-| <img src="assets/icons/trending-up.svg" width="18" height="18" align="top" alt=""> [Moneyball Creator Marketing, Pt. 1](https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt1.html) & [Pt. 2](https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt2.html) | Scraping a million videos, then making it scale |
+| [Movie Rails: Building a Streaming Recommendation Engine from Scratch](https://lewiswcampbell.com/blog/movie-rails-capstone.html) | How I clustered 8,000 films into rails a curator would actually ship |
+| [Building Elle: The AI That Answers My Phone](https://lewiswcampbell.com/blog/) | Voice agents, latency budgets, and letting an LLM touch a real calendar |
+| [Blockchain for Creators: Where Sovereignty Matters](https://lewiswcampbell.com/blog/) | What three years in the creator economy taught me about ownership |
+| [Moneyball Creator Marketing, Pt. 1](https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt1.html) & [Pt. 2](https://lewiswcampbell.com/blog/moneyball-creator-marketing-pt2.html) | Scraping a million videos, then making it scale |
 
 <br>
 
-## <img src="assets/icons/chart-column.svg" width="26" height="26" align="top" alt=""> GitHub at a glance
+## GitHub at a glance
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=LewisWCampbell&hide_border=true&background=0a0a0a&ring=ffcc00&fire=ffcc00&currStreakLabel=ffcc00&sideLabels=f8f8f8&currStreakNum=f8f8f8&sideNums=f8f8f8&dates=a9a9b3&stroke=7b2ff7" alt="GitHub streak">
@@ -135,7 +129,7 @@ I work at the intersection of **data engineering, machine learning, and applied 
 
 <br>
 
-## <img src="assets/icons/graduation-cap.svg" width="26" height="26" align="top" alt=""> Background
+## Background
 
 - **MS, Business Analytics** · Chapman University, Argyros College · 2026 · GPA 3.81 · *2026 Argyros College MSBA Academic Achievement Award* · nominated, James L. Doti Outstanding Graduate Student Award
 - **BS, Business Administration (Marketing)** · Chapman University · 2023
@@ -151,4 +145,4 @@ I work at the intersection of **data engineering, machine learning, and applied 
   <a href="mailto:lwc@lewiswcampbell.com">lwc@lewiswcampbell.com</a>
 </p>
 
-<p align="center"><sub>Icons from <a href="https://lucide.dev">Lucide</a> · Banner and theme match <a href="https://lewiswcampbell.com">lewiswcampbell.com</a>: <code>#0a0a0a</code> · <code>#ffcc00</code> · <code>#7b2ff7</code></sub></p>
+<p align="center"><sub>Banner and theme match <a href="https://lewiswcampbell.com">lewiswcampbell.com</a>: <code>#0a0a0a</code> · <code>#ffcc00</code> · <code>#7b2ff7</code></sub></p>
