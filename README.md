@@ -35,6 +35,14 @@ I work at the intersection of **data engineering, machine learning, and applied 
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/LewisWCampbell/RIDEZ">🏎️ RIDEZ: your phone, turned into a rally navigator</a></h3>
+      <p>An installable driving HUD that streams live GPS and motion sensors into speed, heading and G-force gauges over a Mapbox map, overlays scored "fun roads" from a PostGIS backend, snaps you to the road you're on, and scores how well you drive it. Every drive replays as an animated clip you can export to video. 13.6K lines of strict TypeScript, 124 tests, live in production.</p>
+      <p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Mapbox GL</code> <code>Zustand</code> <code>IndexedDB</code> <code>FastAPI</code> <code>PostGIS</code> <code>Vercel</code></p>
+      <p><a href="https://ridez.mobi">Try it at ridez.mobi</a> · <a href="https://github.com/LewisWCampbell/RIDEZ">Source</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/LewisWCampbell/ELLIE">☎️ Elle: the AI that answers my phone</a></h3>
       <p>A voice + SMS + web agent that answers questions about my work, shows projects in your browser while you talk, and books intro calls onto my real calendar. One Node service on Cloud Run bridging Twilio media streams, Deepgram STT/TTS, Claude, and Google Calendar, with BM25 retrieval over my own knowledge base.</p>
