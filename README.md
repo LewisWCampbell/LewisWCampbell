@@ -27,7 +27,7 @@ I work at the intersection of **data engineering, machine learning, and applied 
 - **Researching:** machine consciousness and alignment at L.U.C.I.D. Lab
 - **Favorite problems:** unsupervised structure in messy catalogs, LLM fine-tuning and evaluation
 - **Thinking about:** philosophy of mind, AI consciousness, decentralized systems
-- **Fastest way to reach me:** [call or text Elle](https://lewiswcampbell.com/ask.html), the AI that answers my phone
+- **Fastest way to reach me:** [call or text Elle](https://lewiswcampbell.com/ask.html), My Ai Assistant
 
 <br>
 
